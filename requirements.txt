@@ -1,0 +1,9 @@
+streamlit
+PyPDF2
+python-docx
+python-pptx
+pillow
+pytesseract
+streamlit-webrtc
+SpeechRecognition
+av
